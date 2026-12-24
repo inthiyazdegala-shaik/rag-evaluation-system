@@ -49,7 +49,7 @@ async def main(path):
         print(scores)
         results.append(scores)
 
-    table = pd.DataFrame(results)
+    os.makedirs("results/evaluation_reports", exist_ok=True); table = pd.DataFrame(results)
     label = os.path.splitext(os.path.basename(path))[0]
     out = f"results/evaluation_reports/{label}_scores.csv"
     table.to_csv(out, index=False)

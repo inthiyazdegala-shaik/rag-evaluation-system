@@ -53,3 +53,5 @@ def ask_document(filename: str, question: str):
     return {"question": question,
             "answer": generate_answer(question, found),
             "sources": found}
+
+UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
