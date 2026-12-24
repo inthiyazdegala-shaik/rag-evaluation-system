@@ -61,3 +61,9 @@ Then open `frontend/dashboard.html` in a browser.
   as a static JSON file
 - Add SHAP for explainability — useful if you're presenting to non-technical stakeholders
   ("why is the model predicting a spike at 7pm?")
+
+## Results (5 questions)
+- Context precision: 1.00
+- Context recall: 1.00
+- Faithfulness: 1.00
+- Answer relevancy: 0.83
